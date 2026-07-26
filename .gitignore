@@ -1,0 +1,19 @@
+# Non-project files
+_非项目文件/
+
+# CodeArts
+.codeartsdoer/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp scripts
+*.ps1
